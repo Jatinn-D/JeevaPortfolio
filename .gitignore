@@ -1,47 +1,16 @@
-# --- Dependencies ---
+
+# Keep secrets and generated files out of git
 node_modules/
-.pnp
-.pnp.js
-
-# --- Testing ---
-coverage/
-
-# --- Build Outputs ---
-dist/
-build/
-*.out
-
-# --- Vite Specific ---
-# This ignores the cache that caused your previous SyntaxError
-.vite/
-
-# --- Environment Variables ---
-# Never commit your secrets!
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# --- OS / System Files ---
+.env.*
+!.env.example
+!.env.sample
+dist/
+.next/
+__pycache__/
+*.pyc
+venv/
+.venv/
 .DS_Store
 Thumbs.db
-*.log
-sentry-debug-log
-yarn-debuglog*
-yarn-error.log*
-npm-debug.log*
-
-# --- Editor / IDE ---
-.vscode/*
-!.vscode/extensions.json
-.idea/
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# --- Lenis & Framer Motion (Optional) ---
-# If you use specific Framer Motion Handshake or local assets
-.framer/
+.claude/settings.local.json
